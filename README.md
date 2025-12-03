@@ -1,1 +1,1 @@
-![Статус сборки](https://github.com/dddarina/dom/actions/workflows/main.yml/badge.svg)
+![Статус сборки](https://github.com/dddarina/dom_task1/actions/workflows/main.yml/badge.svg)
